@@ -1,0 +1,99 @@
+# =========================
+# Rust / Cargo
+# =========================
+/target/
+**/*.rs.bk
+Cargo.lock
+# (remova Cargo.lock do ignore se for aplicação binária)
+
+# =========================
+# Rust tooling
+# =========================
+.cargo/
+rustfmt.toml
+clippy.toml
+
+# =========================
+# IDEs / Editors
+# =========================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ / CLion / RustRover
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*.swn
+*~
+
+# Emacs
+\#*\#
+.\#*
+
+# =========================
+# OS files
+# =========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Logs / runtime
+# =========================
+*.log
+*.pid
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Coverage / profiling
+# =========================
+*.profraw
+*.profdata
+coverage/
+tarpaulin-report.html
+
+# =========================
+# Build artifacts (generic)
+# =========================
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# =========================
+# Packaging
+# =========================
+*.deb
+*.rpm
+*.pkg
+*.tar.gz
+*.zip
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+.cache/
+
